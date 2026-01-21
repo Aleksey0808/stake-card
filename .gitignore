@@ -26,6 +26,7 @@ DerivedData
 /.git/
 /package-lock.json
 /.android/
+/android/
 
 
 *.ttf
