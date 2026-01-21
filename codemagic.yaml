@@ -5,7 +5,7 @@ workflows:
     instance_type: mac_mini_m2
     environment:
       android_signing:
-        - EggCard_key
+        - codemagic
       groups:
         - google_play
       vars:
