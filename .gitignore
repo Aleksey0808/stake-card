@@ -22,10 +22,10 @@ DerivedData
 
 /node_modules/
 /ios/Pods/
-/.android/
 /.expo/
 /.git/
 /package-lock.json
+/.android/
 
 
 *.ttf
