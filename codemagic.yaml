@@ -9,7 +9,7 @@ workflows:
       groups:
         - google_play
       vars:
-        PACKAGE_NAME: "com.eeggccardt"
+        PACKAGE_NAME: "com.egggcaaaaard"
     scripts:
       - name: Install npm dependencies
         script: |
@@ -38,10 +38,10 @@ workflows:
           cd android
           ./gradlew assembleRelease \
             -PversionCode=$UPDATED_BUILD_NUMBER \
-            -PversionName=1.0.$UPDATED_BUILD_NUMBER
+            -PversionName=2.0.$UPDATED_BUILD_NUMBER
           ./gradlew bundleRelease \
             -PversionCode=$UPDATED_BUILD_NUMBER \
-            -PversionName=1.0.$UPDATED_BUILD_NUMBER
+            -PversionName=2.0.$UPDATED_BUILD_NUMBER
     artifacts:
       - android/app/build/outputs/**/*.aab
       - android/app/build/outputs/**/*.apk

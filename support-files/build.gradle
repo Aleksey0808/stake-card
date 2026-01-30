@@ -87,9 +87,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace 'com.eeggccardt'
+    namespace 'com.egggcaaaaard'
     defaultConfig {
-        applicationId 'com.eeggccardt'
+        applicationId 'com.egggcaaaaard'
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

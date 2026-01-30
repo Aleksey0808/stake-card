@@ -56,7 +56,7 @@ const PreviewScreen = ({ navigation }) => {
       source={require('../../assets/loading.png')}
     >
             <View style={styles.progressContainer}>
-              {/* <Text>Updates...</Text> */}
+              {/* <Text>Updates...</Text>  */}
               <Progress.Bar
                 progress={progress}
                 width={140}

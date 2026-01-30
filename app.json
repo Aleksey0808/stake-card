@@ -36,7 +36,7 @@
           }
         ]
       },
-      "bundleIdentifier": "com.eeggccardt",
+      "bundleIdentifier": "com.egggcaaaaard",
       "associatedDomains": [
         "eggcard.onelink.me"
       ]
@@ -47,7 +47,7 @@
         "foregroundImage": "./assets/logoDouble.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.eeggccardt",
+      "package": "com.egggcaaaaard",
       "permissions": [
         "com.google.android.gms.permission.AD_ID",
         "android.permission.CAMERA",
@@ -106,10 +106,10 @@
               "appExtensions": [
                 {
                   "targetName": "OneSignalNotificationServiceExtension",
-                  "bundleIdentifier": "com.eeggccardt.OneSignalNotificationServiceExtension",
+                  "bundleIdentifier": "com.egggcaaaaard.OneSignalNotificationServiceExtension",
                   "entitlements": {
                     "com.apple.security.application-groups": [
-                      "group.com.eeggccardt.onesignal"
+                      "group.com.egggcaaaaard.onesignal"
                     ]
                   }
                 }
@@ -119,7 +119,7 @@
         }
       }
     },
-    "runtimeVersion": "1.0.0",
+    "runtimeVersion": "1.0.1",
     "updates": {
       "requestHeaders": {
         "expo-channel-name": "eggcard"
